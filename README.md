@@ -1,3 +1,6 @@
+# Student Performance Prediction
+
+A web app that predicts a student's final grade using machine learning. It uses study time, past failures, absences and earlier exam grades, and shows whether the student is likely to pass or fail. Data: UCI Student Performance dataset.
 ## Tools
 Python, Pandas, scikit-learn, Streamlit
 
